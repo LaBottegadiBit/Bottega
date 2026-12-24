@@ -190,10 +190,10 @@ body.pulita>*:not(#frame){display:none!important}
   <footer><span id="sync"></span><button class="btn g" id="aggiorna">Aggiorna dal Quaderno</button></footer>
 </section>
 
-<script>const TOK="",RENDER=false;self.BOTTEGA_DAL_VIVO=true;self.BOTTEGA_LEGGERA=true;self.BOTTEGA_VERSIONE="2b3f43b733";{const q=new URLSearchParams(location.search);if(q.has('prova')&&+q.get('oggi')>0)self.BOTTEGA_OGGI=+q.get('oggi');if(q.has('prova')&&q.get('venduti'))self.BOTTEGA_PROVA_VENDUTI=q.get('venduti').split(';')}
+<script>const TOK="",RENDER=false;self.BOTTEGA_DAL_VIVO=true;self.BOTTEGA_LEGGERA=true;self.BOTTEGA_VERSIONE="cdf460f289";{const q=new URLSearchParams(location.search);if(q.has('prova')&&+q.get('oggi')>0)self.BOTTEGA_OGGI=+q.get('oggi');if(q.has('prova')&&q.get('venduti'))self.BOTTEGA_PROVA_VENDUTI=q.get('venduti').split(';')}
 </script>
 <script src="vendor/three.min.js"></script>
-<script src="scena.js?v=2b3f43b733"></script>
+<script src="scena.js?v=cdf460f289"></script>
 <script>
 const $=q=>document.querySelector(q),V3=(x,y,z)=>new THREE.Vector3(x,y,z);
 const CI={rest:'#3E3660',think:'#29D3C2',idea:'#FFD23F'};
@@ -565,11 +565,11 @@ try{(()=>{
  function tappa(i){n=Math.max(0,Math.min(TAPPE.length-1,i));chiudiElenco();T.className='in';
   conta.textContent=`${n+1} di ${TAPPE.length}`;riga.textContent=TAPPE[n][0];$('#tourIndietro').disabled=n===0;$('#tourAvanti').disabled=n===TAPPE.length-1;TAPPE[n][1]()}
  function chiudi(){T.className='';chiudiElenco()}
- const LISTA=(BOTTEGA.UTENTI||[]).filter(u=>u.ripiano!=null&&u.ogg!=='piantina');
+ const LISTA=(BOTTEGA.UTENTI||[]).filter(u=>(u.ripiano!=null||u.terra)&&u.ogg!=='piantina');
  function dove(u){
   const id='u:'+u.chi+'|'+u.ogg;
   const f=(BOTTEGA.fatti||[]).find(x=>x.chi===u.chi&&x.ogg===u.ogg);
-  if(f){const p=pos(f.g);if(!f.g.parent||p.lengthSq()<1e-6)p.set(u.x,RIP[u.ripiano]+.04,-2.6);const z=zonaDi(p.x,p.z);
+  if(f){const p=pos(f.g);if(!f.g.parent||p.lengthSq()<1e-6){if(u.terra)p.set(u.terra[0],.03,u.terra[1]);else p.set(u.x,RIP[u.ripiano]+.04,-2.6)}const z=zonaDi(p.x,p.z);
    return {z,p:p.add(V3(0,.12,0)),yw:0,pt:.08,d:2.3,testo:z==='bottega'?'Eccolo: sta sullo scaffale della bottega.':'Eccolo.'}}
   const v=(MAGAZ.voxel||[]).find(x=>x.id===id);
   if(v){const p=pos(v.g);return {z:'magazzino',p:p.add(V3(0,.12,0)),yw:Math.PI,pt:.06,d:2.1,testo:'Eccolo: da Otto, in magazzino, nella sezione VOXEL · 8 BIT.'}}
@@ -802,7 +802,7 @@ const AIUTO_PROVA=QS.get('aiuto')||'',AIUTO_GRANDE=.55,AIUTI={};
 const AIUTO_STILI={
  ciak:{nome:'CIAK · la regista',maglia:'#2A2238',grembiule:'#B3262E',tasca:'#FFD23F',gambe:'#3A3558',ciocca:'#FF5A5F',lunghi:true,casa:[0,1.5],zona:'studio',riposo:STUDIO.posti,
   versi:['Motore…','Azione!','Più vicino!','Buona la prima!','Luce, più luce!','Stop! Da capo.','Qui ci vuole un primo piano'],
-  posti:[[-1.3,1.45,'inquadra'],[0,1.55,'ciak'],[1.3,1.45,'inquadra'],[2.35,1.15,'pensa'],[-2.2,1.35,'ciak']],guarda:()=>bit.root.position,
+  posti:[[.75,1.5,'inquadra'],[1.3,1.45,'ciak'],[2.35,1.15,'pensa']], guarda:()=>bit.root.position,
   accessori(v,h){const R='#B3262E';box(.74,.1,.6,R,0,.4,-.02,h);box(.5,.09,.42,R,.07,.47,-.05,h);box(.06,.07,.06,INK,.07,.54,-.05,h);
    const c=grp(v.fR,0,-.24,.12);c.scale.setScalar(.85);v.ciak=c;box(.36,.24,.03,INK,0,0,0,c);[-.1,0,.1].forEach(x=>box(.05,.2,.032,'#FFFFFF',x,0,0,c));
    v.batti=grp(c,-.18,.15,0);box(.36,.06,.03,'#FFFFFF',.18,0,0,v.batti);[.08,.2,.3].forEach(x=>box(.05,.062,.032,INK,x,0,0,v.batti))}},
@@ -853,7 +853,7 @@ function aiutoStrada(v,x,z,zm){let da=V3(v.g.position.x,0,v.g.position.z),zn=v.z
   for(const w of tr){w.zona=zn;via.push(w)}da=V3(q[0],0,q[1]);da.zona=zz;via.push(da);zn=zz}
  const tr=aiutoVia(da,V3(x,0,z),zn);if(!tr)return null;for(const w of tr){w.zona=zn;via.push(w)}return via}
 function aiutoMuri(zn='bottega'){if(zn!=='bottega')return AMBIENTI[zn].ostacoli.map(r=>({x0:r.x0-.24,x1:r.x1+.24,z0:r.z0-.24,z1:r.z1+.24}));
- const q=[BANCO],p=bit.root.position;if(TAVOLO){const [ex,ez]=est(TAVOLO);q.push({x0:TAVOLO.x-ex,x1:TAVOLO.x+ex,z0:TAVOLO.z-ez,z1:TAVOLO.z+ez})}
+ const q=[BANCO,{x0:-2.95,x1:.35,z0:1,z1:1.95} ],p=bit.root.position;if(TAVOLO){const [ex,ez]=est(TAVOLO);q.push({x0:TAVOLO.x-ex,x1:TAVOLO.x+ex,z0:TAVOLO.z-ez,z1:TAVOLO.z+ez})}
  q.push({x0:p.x-.25,x1:p.x+.25,z0:p.z-.25,z1:p.z+.25});return q.map(r=>({x0:r.x0-.24,x1:r.x1+.24,z0:r.z0-.24,z1:r.z1+.24}))}
 function aiutoVia(A,B,zn='bottega'){const G=zn==='bottega'?GIRO_B:AMBIENTI[zn].giro,Q=aiutoMuri(zn).filter(o=>!(A.x>o.x0&&A.x<o.x1&&A.z>o.z0&&A.z<o.z1)),N=[A,B];
  if(Q.some(o=>B.x>o.x0&&B.x<o.x1&&B.z>o.z0&&B.z<o.z1))return null;

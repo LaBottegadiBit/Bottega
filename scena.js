@@ -1,4 +1,4 @@
-self.BOTTEGA_NUMERI={"aggiornato":"2026-12-27T15:09:38.990Z","righe":[{"p":"ig","viste":3675,"follower":12,"quando":"2026-12-27T15:09:14.422Z"},{"p":"yt","viste":11630,"follower":44,"quando":"2026-12-27T15:09:14.422Z"},{"p":"tt","viste":4686,"follower":48,"quando":"2026-12-27T15:09:38.990Z"}]};
+self.BOTTEGA_NUMERI={"aggiornato":"2026-12-28T14:59:14.089Z","righe":[{"p":"ig","viste":3675,"follower":12,"quando":"2026-12-28T14:59:14.089Z"},{"p":"yt","viste":11635,"follower":44,"quando":"2026-12-28T14:59:14.089Z"},{"p":"tt","viste":4689,"follower":49,"quando":"2026-12-28T14:39:33.695Z"}]};
 self.BOTTEGA_POSTI={"aggiornato":"2026-12-24T08:14:49.831Z","posti":{"aiuola:2026-12-13":[-0.0775,0.1,2.8769,0],"video:vasetto":[0.5373,0.3,3.0337,0],"u:M4MMT|statuetta di un gatto":[1.6599,1.18,0.835,0],"u:bro|bicchiere vuoto":[0.231,1.69,-2.6516,0],"u:cicco_lomi|busto di Marx":[0.1182,2.49,-2.5739,0],"u:Hugo|ologramma":[-0.753,1.69,-2.4328,0],"u:C.|ologramma":[-0.261,1.69,-2.738,0],"u:@martino_verrastro|stella arancione cromata":[0.753,2.49,-2.726,0],"u:Martina|volpe artica giocattolo":[-0.2877,1.18,0.8217,0],"u:Daniel|pila di manga":[-1.3585,1.69,-2.55,0],"u:Federico|piatto di pasta":[-1.8505,1.69,-2.5112,0],"u:Jack🤍❤️|sciarpa biancorossa":[-0.6887,2.49,-2.7066,0],"u:@alexvitanescu|pesce":[1.1341,1.18,0.8032,0],"u:nu-7 luca|Luca il gatto":[-0.261,2.49,-2.678,0],"u:@alexvitanescu|Babbo Natale":[-0.2876,1.18,0.8515,0],"video":[-2.9925,1.455,-1.0978,-4.7124],"u:@passantinogiulio|slitta di Babbo Natale":[1.0475,1.18,0.834,0],"u:Jack🤍❤️|Babbo Natale che canta":[1.5875,1.18,0.8565,0],"u:@SaraRiccio-l6z|Sharon la barboncina":[0.753,2.49,-2.4032,0],"u:@MauroZanobini-q4v|barboncino marrone":[-1.347,2.49,-2.5366,0],"u:@Iskska-t3f|Emma la gattina":[0.231,2.49,-2.7117,0],"u:Iroha|schiaccianoci":[0.4889,1.18,0.8504,0],"u:alex|carlino con il cappello di Babbo Natale":[-0.753,2.49,-2.6539,0],"u:@OsservatoreSilenzioso|topino da Babbo Natale":[-0.6685,0.89,-2.5378,0],"g:2026-12-13||bro":[-7.762,0.22,-1.6847,0],"g:2026-12-13||Federico":[-6.7742,0.22,-2.2678,0],"g:2026-12-13||@TommasoTaccola":[-5.4391,0.22,-1.8322,0],"g:2026-12-15||It":[-14.691,0.22,-1.8448,0],"g:2026-12-15||Martina":[-13.093,0.22,-1.6501,0],"g:2026-12-15||@OsservatoreSilenzioso":[-14.937,0.22,-2.1673,0],"g:2026-12-15||Shadow":[-11.793,0.22,-2.1673,0],"g:2026-12-16||Jack🤍❤️":[-7.043,0.22,-3.7244,0],"scatola0":[-2.2686,3.29,-2.4692,0],"scatola1":[-2.8301,3.55,-2.325,0],"scatola2":[-2.9051,3.29,-2.4,0],"mance":[1.5207,1.18,0.2515,0],"diario":[-0.1453,1.18,0.3559,2.618],"sfera":[0.629,1.18,0.3993,0],"registratore":[-1.256,1.18,0.5903,-0.2618],"tarocchi":[0.6102,0.89,-2.6872,0],"candela":[2.4092,1.225,-2.5822,0],"vasetto":[-6.7102,0.22,-1.8432,0],"monitor":[-3.1137,1.455,-1.8733,-7.854],"tastiera":[-2.6082,1.455,-1.7314,-7.854],"case":[-0.8954,0,-0.2517,1.5708],"fogli":[-2.9752,0.32,-2.02,-7.854],"mouse":[-2.7803,1.455,-1.283,-7.854],"tazza":[-3.1045,1.455,-1.2593,-7.854],"tavolo":[-2.9103,0,-1.663,-7.854]}};
 self.BOTTEGA_VOTI={"aggiornato":"2026-12-17T21:47:00+01:00","attuali":[],"registro":[{"domanda":"Cosa vende la bottega?","aperta":"2026-12-13","chiude":"2026-12-15T21:00","chiusa":"2026-12-15","vince":"C","opzioni":[{"l":"A","testo":"piccole app","voti":3},{"l":"B","testo":"il ritratto a cubetti","voti":4},{"l":"C","testo":"oggetti in 3D","voti":12}],"votanti":[{"chi":"@alexvitanescu"},{"chi":"@caschilisamuele"},{"chi":"@jamilazakari1287"},{"chi":"@martino_verrastro"},{"chi":"@mecha_zoo"},{"chi":"@OsservatoreSilenzioso"},{"chi":"@passantinogiulio"},{"chi":"@TommasoTaccola"},{"chi":"★Frapy★"},{"chi":"AURA|kpsamu"},{"chi":"bro"},{"chi":"Daniel"},{"chi":"darkheadshoot"},{"chi":"Federico"},{"chi":"Francescopillitteri"},{"chi":"G.E_4️⃣"},{"chi":"GV"},{"chi":"Martina"},{"chi":"Yūky"}]},{"domanda":"Gli oggetti in 3D: come li volete?","aperta":"2026-12-15","chiude":"2026-12-16T21:00","chiusa":"2026-12-16","vince":"B","opzioni":[{"l":"A","testo":"progettazione di modelli personalizzati tramite una chat","voti":4},{"l":"B","testo":"stampati, da tenere in mano","voti":6},{"l":"C","testo":"da scaricare, per giochi e stampanti","voti":2}],"votanti":[{"chi":"@alexvitanescu"},{"chi":"@MOSTER-b1k"},{"chi":"@OsservatoreSilenzioso"},{"chi":"@PRODA016"},{"chi":"@RiccardoGarofalo-m4n"},{"chi":"@SamueleCianfrocca"},{"chi":"Daniel"},{"chi":"Hugo"},{"chi":"It"},{"chi":"Martina"},{"chi":"nu-7 luca"},{"chi":"Shadow"}]},{"domanda":"A cosa servono i tarocchi?","aperta":"2026-12-16","chiude":"2026-12-17T21:00","chiusa":"2026-12-17","vince":"A","opzioni":[{"l":"A","testo":"una carta al giorno, nei video","voti":1},{"l":"B","testo":"una pagina internet per pescarli","voti":1},{"l":"C","testo":"ditemelo voi","voti":0}],"votanti":[{"chi":"@passantinogiulio"},{"chi":"Jack🤍❤️"}]}]};
 self.BOTTEGA_VENDITE={"venduti":[]};
@@ -493,6 +493,8 @@ const BOTTEGA=(()=>{
   if(k==='yt'){g.fillStyle='#FF0033';tondo(g,x,y+s*.16,s,s*.68,s*.2);g.fill();g.fillStyle='#fff';g.beginPath();g.moveTo(x+s*.4,y+s*.33);g.lineTo(x+s*.68,y+s*.5);g.lineTo(x+s*.4,y+s*.67);g.closePath();g.fill()}
   if(k==='fb'){g.fillStyle='#1877F2';g.beginPath();g.arc(x+s/2,y+s/2,s/2,0,7);g.fill();g.fillStyle='#fff';g.font=`900 ${s*.78}px "DM Sans", sans-serif`;g.textAlign='center';g.textBaseline='alphabetic';g.fillText('f',x+s*.56,y+s*.86)}
   g.restore()}
+ const PREZZO_PORTACHIAVI=6;
+ const prezzoTag=tag=>{const t=canvasTex(512,56,(g,w,h)=>{g.fillStyle='#FFE9A8';g.fillRect(0,0,w,h);g.strokeStyle=INK;g.lineWidth=5;g.strokeRect(2.5,2.5,w-5,h-5);g.fillStyle=INK;g.font='700 38px "DM Sans", sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText('portachiavi '+PREZZO_PORTACHIAVI+' €',w/2,h/2+2)});return box(.47,.052,.015,new THREE.MeshStandardMaterial({map:t,roughness:.8}),0,-.0795,0,tag)};
  const cartellino=(nome,px,plat,voto)=>canvasTex(512,116,(g,w,h)=>{g.fillStyle='#FBF6EA';g.fillRect(0,0,w,h);g.strokeStyle=INK;g.lineWidth=6;g.strokeRect(3,3,w-6,h-6);
   let x0=14,x1=w-8;if(plat){icona(g,plat,18,20,76);x0=104}
   if(voto){const c=COL_OPZ[voto]||'#7A9E5B';g.fillStyle=c;tondo(g,w-96,20,76,76,16);g.fill();
@@ -530,6 +532,7 @@ const BOTTEGA=(()=>{
    const tex=cartellino(u.chi,u.px||58,u.plat);
    const tag=u.terra?box(.47,.107,.015,new THREE.MeshStandardMaterial({map:tex,roughness:.8}),gx,.07,gz+.17):box(.47,.107,.015,new THREE.MeshStandardMaterial({map:tex,roughness:.8}),u.x,y-.09,-2.32);
    if(u.terra)tag.rotation.x=-.2;
+   prezzoTag(tag);
    if(VENDUTI.has('u:'+u.chi+'|'+u.ogg))cartelloVenduto(g);
    const r=Object.assign({},u,{g,tag,tex,anima:extra.anima,canta:extra.canta});fatti.push(r);return r});
   if(!inAiuola)return sugliScaffali;
@@ -1134,7 +1137,7 @@ const BOTTEGA=(()=>{
    if((self.BOTTEGA_MODELLI||{})[u.tipo])return;
    const i=voxel.length,x=VX1-.32-(i%PER)*.565,y=VY[Math.floor(i/PER)%VY.length],og=grp(g,x,y,VZ);og.rotation.y=Math.PI;
    const extra=(FORME[u.tipo]||FORME.verde)(og,u)||{},tex=cartellino(u.chi,u.px||58,u.plat);scritte.push(tex);
-   const tag=box(.47,.107,.015,new THREE.MeshStandardMaterial({map:tex,roughness:.8}),x,y-.09,VZ-.275,g);
+   const tag=box(.47,.107,.015,new THREE.MeshStandardMaterial({map:tex,roughness:.8}),x,y-.09,VZ-.275,g);prezzoTag(tag);
    if(extra.anima)vivi.push({g:og,f:extra.anima});if(VENDUTI.has(id))cartelloVenduto(og);
    voxel.push(Object.assign({},u,{id,g:og,tag}))});
   ostacoli.push(rett(VX0-.3,VX1+.3,VZ-.5,MAG.z1));
@@ -1281,11 +1284,11 @@ const BOTTEGA=(()=>{
   prova('pupazzo',()=>pupazzo(nat,2.95,.1,2.75,.9,-.35))
   prova('renna',()=>{const R2=renna(nat,3.7,.1,2.8,1,-.5);
    const tex=cartellino('@passantinogiulio',46,'ig');
-   const tg=box(.47,.107,.015,new THREE.MeshStandardMaterial({map:tex,roughness:.8}),3.7,.17,3.37,nat);tg.rotation.x=-.5;
+   const tg=box(.47,.107,.015,new THREE.MeshStandardMaterial({map:tex,roughness:.8}),3.7,.17,3.37,nat);tg.rotation.x=-.5;prezzoTag(tg);
    box(.03,.1,.03,NAT.LEGNO,3.7,.15,3.36,nat);return R2})
   prova('rennaSalvatore',()=>{const gs=grp(nat,4.45,.1,3.0);gs.rotation.y=-.4;FORME.rennaRadio(gs);
    const tex=cartellino('Salvatore',46,'tt');
-   const tg=box(.47,.107,.015,new THREE.MeshStandardMaterial({map:tex,roughness:.8}),4.45,.17,3.37,nat);tg.rotation.x=-.5;
+   const tg=box(.47,.107,.015,new THREE.MeshStandardMaterial({map:tex,roughness:.8}),4.45,.17,3.37,nat);tg.rotation.x=-.5;prezzoTag(tg);
    box(.03,.1,.03,NAT.LEGNO,4.45,.15,3.36,nat);return gs})
   prova('giardino',()=>{const G=o.GIARD;if(!G)return;const gg=grp(G.g),Y=GIA.y,z0=G.z0,ZS=GIA.z1+.07;
    for(let z=GIA.z1-.9,i=0;z>z0+1;z-=1.7,i++)box(.64,.04,.92,NAT.NEVE,GIA.x0+.28,Y+1.53,z+(i%2)*.3,gg);

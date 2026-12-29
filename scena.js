@@ -1,4 +1,4 @@
-self.BOTTEGA_NUMERI={"aggiornato":"2026-12-28T14:59:14.089Z","righe":[{"p":"ig","viste":3675,"follower":12,"quando":"2026-12-28T14:59:14.089Z"},{"p":"yt","viste":11635,"follower":44,"quando":"2026-12-28T14:59:14.089Z"},{"p":"tt","viste":4689,"follower":49,"quando":"2026-12-28T14:39:33.695Z"}]};
+self.BOTTEGA_NUMERI={"aggiornato":"2026-12-29T15:03:39.462Z","righe":[{"p":"ig","viste":3679,"follower":12,"quando":"2026-12-29T15:03:12.729Z"},{"p":"yt","viste":11639,"follower":44,"quando":"2026-12-29T15:03:12.729Z"},{"p":"tt","viste":4717,"follower":50,"quando":"2026-12-29T15:03:39.462Z"}]};
 self.BOTTEGA_POSTI={"aggiornato":"2026-12-24T08:14:49.831Z","posti":{"aiuola:2026-12-13":[-0.0775,0.1,2.8769,0],"video:vasetto":[0.5373,0.3,3.0337,0],"u:M4MMT|statuetta di un gatto":[1.6599,1.18,0.835,0],"u:bro|bicchiere vuoto":[0.231,1.69,-2.6516,0],"u:cicco_lomi|busto di Marx":[0.1182,2.49,-2.5739,0],"u:Hugo|ologramma":[-0.753,1.69,-2.4328,0],"u:C.|ologramma":[-0.261,1.69,-2.738,0],"u:@martino_verrastro|stella arancione cromata":[0.753,2.49,-2.726,0],"u:Martina|volpe artica giocattolo":[-0.2877,1.18,0.8217,0],"u:Daniel|pila di manga":[-1.3585,1.69,-2.55,0],"u:Federico|piatto di pasta":[-1.8505,1.69,-2.5112,0],"u:Jack🤍❤️|sciarpa biancorossa":[-0.6887,2.49,-2.7066,0],"u:@alexvitanescu|pesce":[1.1341,1.18,0.8032,0],"u:nu-7 luca|Luca il gatto":[-0.261,2.49,-2.678,0],"u:@alexvitanescu|Babbo Natale":[-0.2876,1.18,0.8515,0],"video":[-2.9925,1.455,-1.0978,-4.7124],"u:@passantinogiulio|slitta di Babbo Natale":[1.0475,1.18,0.834,0],"u:Jack🤍❤️|Babbo Natale che canta":[1.5875,1.18,0.8565,0],"u:@SaraRiccio-l6z|Sharon la barboncina":[0.753,2.49,-2.4032,0],"u:@MauroZanobini-q4v|barboncino marrone":[-1.347,2.49,-2.5366,0],"u:@Iskska-t3f|Emma la gattina":[0.231,2.49,-2.7117,0],"u:Iroha|schiaccianoci":[0.4889,1.18,0.8504,0],"u:alex|carlino con il cappello di Babbo Natale":[-0.753,2.49,-2.6539,0],"u:@OsservatoreSilenzioso|topino da Babbo Natale":[-0.6685,0.89,-2.5378,0],"g:2026-12-13||bro":[-7.762,0.22,-1.6847,0],"g:2026-12-13||Federico":[-6.7742,0.22,-2.2678,0],"g:2026-12-13||@TommasoTaccola":[-5.4391,0.22,-1.8322,0],"g:2026-12-15||It":[-14.691,0.22,-1.8448,0],"g:2026-12-15||Martina":[-13.093,0.22,-1.6501,0],"g:2026-12-15||@OsservatoreSilenzioso":[-14.937,0.22,-2.1673,0],"g:2026-12-15||Shadow":[-11.793,0.22,-2.1673,0],"g:2026-12-16||Jack🤍❤️":[-7.043,0.22,-3.7244,0],"scatola0":[-2.2686,3.29,-2.4692,0],"scatola1":[-2.8301,3.55,-2.325,0],"scatola2":[-2.9051,3.29,-2.4,0],"mance":[1.5207,1.18,0.2515,0],"diario":[-0.1453,1.18,0.3559,2.618],"sfera":[0.629,1.18,0.3993,0],"registratore":[-1.256,1.18,0.5903,-0.2618],"tarocchi":[0.6102,0.89,-2.6872,0],"candela":[2.4092,1.225,-2.5822,0],"vasetto":[-6.7102,0.22,-1.8432,0],"monitor":[-3.1137,1.455,-1.8733,-7.854],"tastiera":[-2.6082,1.455,-1.7314,-7.854],"case":[-0.8954,0,-0.2517,1.5708],"fogli":[-2.9752,0.32,-2.02,-7.854],"mouse":[-2.7803,1.455,-1.283,-7.854],"tazza":[-3.1045,1.455,-1.2593,-7.854],"tavolo":[-2.9103,0,-1.663,-7.854]}};
 self.BOTTEGA_VOTI={"aggiornato":"2026-12-17T21:47:00+01:00","attuali":[],"registro":[{"domanda":"Cosa vende la bottega?","aperta":"2026-12-13","chiude":"2026-12-15T21:00","chiusa":"2026-12-15","vince":"C","opzioni":[{"l":"A","testo":"piccole app","voti":3},{"l":"B","testo":"il ritratto a cubetti","voti":4},{"l":"C","testo":"oggetti in 3D","voti":12}],"votanti":[{"chi":"@alexvitanescu"},{"chi":"@caschilisamuele"},{"chi":"@jamilazakari1287"},{"chi":"@martino_verrastro"},{"chi":"@mecha_zoo"},{"chi":"@OsservatoreSilenzioso"},{"chi":"@passantinogiulio"},{"chi":"@TommasoTaccola"},{"chi":"★Frapy★"},{"chi":"AURA|kpsamu"},{"chi":"bro"},{"chi":"Daniel"},{"chi":"darkheadshoot"},{"chi":"Federico"},{"chi":"Francescopillitteri"},{"chi":"G.E_4️⃣"},{"chi":"GV"},{"chi":"Martina"},{"chi":"Yūky"}]},{"domanda":"Gli oggetti in 3D: come li volete?","aperta":"2026-12-15","chiude":"2026-12-16T21:00","chiusa":"2026-12-16","vince":"B","opzioni":[{"l":"A","testo":"progettazione di modelli personalizzati tramite una chat","voti":4},{"l":"B","testo":"stampati, da tenere in mano","voti":6},{"l":"C","testo":"da scaricare, per giochi e stampanti","voti":2}],"votanti":[{"chi":"@alexvitanescu"},{"chi":"@MOSTER-b1k"},{"chi":"@OsservatoreSilenzioso"},{"chi":"@PRODA016"},{"chi":"@RiccardoGarofalo-m4n"},{"chi":"@SamueleCianfrocca"},{"chi":"Daniel"},{"chi":"Hugo"},{"chi":"It"},{"chi":"Martina"},{"chi":"nu-7 luca"},{"chi":"Shadow"}]},{"domanda":"A cosa servono i tarocchi?","aperta":"2026-12-16","chiude":"2026-12-17T21:00","chiusa":"2026-12-17","vince":"A","opzioni":[{"l":"A","testo":"una carta al giorno, nei video","voti":1},{"l":"B","testo":"una pagina internet per pescarli","voti":1},{"l":"C","testo":"ditemelo voi","voti":0}],"votanti":[{"chi":"@passantinogiulio"},{"chi":"Jack🤍❤️"}]}]};
 self.BOTTEGA_VENDITE={"venduti":[]};
@@ -1130,28 +1130,30 @@ const BOTTEGA=(()=>{
   const tM3=tSez('MODELLI 3D',GIALLO);[[0,.012],[Math.PI,-.012]].forEach(([ry,dz])=>targa(3,.58,tM3,g,xP,3.3,-3.75+dz,ry));[-1.3,1.3].forEach(dx=>liscio(.02,H-3.59,.02,INK,xP+dx,(H+3.59)/2,-3.75,g));
   ostacoli.push(rett(9,9.6+(nP-1)*2.3+.6,-4.3,-3.2));
   vivi.push(...giostre.map(gi=>({g:gi,f:T=>{gi.rotation.y=T*.5}})));
-  const VX0=6.5,VX1=11.1,VZ=1.68,VY=[.62,1.22,1.82,2.42],PER=8,voxel=[],passati=[];
-  [VX0-.06,(VX0+VX1)/2,VX1+.06].forEach(x=>liscio(.08,3,.5,'#3F6FB5',x,1.5,VZ,g));VY.forEach(y=>{liscio(VX1-VX0+.12,.05,.5,'#C9B79A',(VX0+VX1)/2,y-.025,VZ,g);liscio(VX1-VX0+.12,.07,.04,ARANCIO,(VX0+VX1)/2,y-.035,VZ-.25,g)});
-  targa(3.2,.62,tSez('VOXEL · 8 BIT','#29D3C2'),g,(VX0+VX1)/2,3.42,VZ-.02,Math.PI);liscio(3.3,.72,.05,INK,(VX0+VX1)/2,3.42,VZ+.02,g);
+  const VX0=6.5,VX1=11.1,VZ=1.68,VY=[.62,1.22,1.82,2.42],PER=8,voxel=[],passati=[],POSTI=PER*VY.length,PASSO=VX1-VX0+.35;
+  const NB=Math.max(1,Math.ceil(UTENTI.filter(u=>passato(u)&&!(self.BOTTEGA_MODELLI||{})[u.tipo]).length/POSTI)),FINE=VX1+.06+(NB-1)*PASSO,MX=NB>1?29.2:12.6;
+  for(let b=0;b<NB;b++){const o=b*PASSO;
+  [VX0-.06,(VX0+VX1)/2,VX1+.06].forEach(x=>liscio(.08,3,.5,'#3F6FB5',x+o,1.5,VZ,g));VY.forEach(y=>{liscio(VX1-VX0+.12,.05,.5,'#C9B79A',(VX0+VX1)/2+o,y-.025,VZ,g);liscio(VX1-VX0+.12,.07,.04,ARANCIO,(VX0+VX1)/2+o,y-.035,VZ-.25,g)});
+  targa(3.2,.62,tSez(b?'VOXEL · 8 BIT · '+(b+1):'VOXEL · 8 BIT','#29D3C2'),g,(VX0+VX1)/2+o,3.42,VZ-.02,Math.PI);liscio(3.3,.72,.05,INK,(VX0+VX1)/2+o,3.42,VZ+.02,g)}
   UTENTI.filter(passato).sort((a,b)=>arrivoDi(a)-arrivoDi(b)).forEach(u=>{const id='u:'+u.chi+'|'+u.ogg;passati.push(id);
    if((self.BOTTEGA_MODELLI||{})[u.tipo])return;
-   const i=voxel.length,x=VX1-.32-(i%PER)*.565,y=VY[Math.floor(i/PER)%VY.length],og=grp(g,x,y,VZ);og.rotation.y=Math.PI;
+   const i=voxel.length,b=Math.floor(i/POSTI),j=i%POSTI,x=VX1-.32-(j%PER)*.565+b*PASSO,y=VY[Math.floor(j/PER)],og=grp(g,x,y,VZ);og.rotation.y=Math.PI;
    const extra=(FORME[u.tipo]||FORME.verde)(og,u)||{},tex=cartellino(u.chi,u.px||58,u.plat);scritte.push(tex);
    const tag=box(.47,.107,.015,new THREE.MeshStandardMaterial({map:tex,roughness:.8}),x,y-.09,VZ-.275,g);prezzoTag(tag);
    if(extra.anima)vivi.push({g:og,f:extra.anima});if(VENDUTI.has(id))cartelloVenduto(og);
    voxel.push(Object.assign({},u,{id,g:og,tag}))});
-  ostacoli.push(rett(VX0-.3,VX1+.3,VZ-.5,MAG.z1));
+  ostacoli.push(rett(VX0-.3,FINE+.3,VZ-.5,MAG.z1));
   let sd=11;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
   [-7.3,-10.5,-13.7].forEach(z=>{for(let x=9;x<=29;x+=5)[-.5,.5].forEach(dz=>liscio(.1,5.3,.1,'#3F6FB5',x,2.65,z+dz,g));
    for(let b=0;b<4;b++){const xb=11.5+b*5;[1.9,3.6].forEach(y=>{[-.5,.5].forEach(dz=>liscio(4.9,.12,.06,ARANCIO,xb,y,z+dz,g));liscio(4.8,.04,1,'#C9B79A',xb,y+.07,z,g)});
     [.012,1.99,3.69].forEach((y,lv)=>{let xx=xb-2.1;while(xx<xb+1.7){if(rnd()<(lv?.3:.42)){const w=.6+rnd()*.5,h=.45+rnd()*.5,dd=.6+rnd()*.3;liscio(w,h,dd,CART[Math.floor(rnd()*CART.length)],xx+w/2,y+h/2,z+(rnd()-.5)*.1,g);xx+=w+.15}else xx+=.8+rnd()*.6}})}
    ostacoli.push(rett(8.8,29.2,z-.7,z+.7))});
-  [16.5,19.4,22.3,26.4].forEach((x,i)=>{liscio(1.25,.12,1.05,'#C9A27A',x,.072,1.2,g);box(1.05,.8+i%2*.3,.9,CART[(i*2)%6],x,.53+i%2*.15,1.2,g);if(i%2===0)box(.7,.5,.7,CART[(i+3)%6],x-.1,1.19,1.15,g);ostacoli.push(rett(x-.75,x+.75,.55,1.85))});
-  const mu=grp(g,12.6,0,.9);mu.rotation.y=-.45;box(1.5,.6,.9,'#F2B705',0,.55,0,mu);box(.5,.78,.9,'#D99E00',-.72,.62,0,mu);box(.4,.12,.4,INK,-.1,.92,0,mu);box(.1,.4,.4,INK,-.3,1.1,0,mu);
+  [16.5,19.4,22.3,26.4].forEach((x,i)=>{if(x-.75<FINE+.3)return;liscio(1.25,.12,1.05,'#C9A27A',x,.072,1.2,g);box(1.05,.8+i%2*.3,.9,CART[(i*2)%6],x,.53+i%2*.15,1.2,g);if(i%2===0)box(.7,.5,.7,CART[(i+3)%6],x-.1,1.19,1.15,g);ostacoli.push(rett(x-.75,x+.75,.55,1.85))});
+  const mu=grp(g,MX,0,.9);mu.rotation.y=-.45;box(1.5,.6,.9,'#F2B705',0,.55,0,mu);box(.5,.78,.9,'#D99E00',-.72,.62,0,mu);box(.4,.12,.4,INK,-.1,.92,0,mu);box(.1,.4,.4,INK,-.3,1.1,0,mu);
   [[.35,.4],[.35,-.4],[-.45,.4],[-.45,-.4]].forEach(([x,z])=>liscio(.05,1,.05,INK,x,1.36,z,mu));box(.95,.05,.9,INK,-.05,1.88,0,mu);[-.3,.3].forEach(z=>liscio(.08,2.3,.08,'#3A3558',.82,1.15,z,mu));
   box(.06,.5,.75,'#3A3558',.88,.5,0,mu);[-.25,.25].forEach(z=>box(.9,.05,.12,'#8A8F98',1.3,.22,z,mu));[[.5,.48],[.5,-.48],[-.5,.48],[-.5,-.48]].forEach(([x,z])=>box(.36,.36,.16,INK,x,.19,z,mu));
   box(.04,.2,.2,INK,.25,1.05,0,mu).rotation.z=.5;box(.7,.5,.7,CART[3],1.3,.5,0,mu);const faro=box(.1,.1,.1,mat(ARANCIO,{emissive:ARANCIO,emissiveIntensity:1.4}),-.05,1.96,0,mu);
-  ostacoli.push(rett(11.4,14.4,-.05,1.95));
+  ostacoli.push(rett(MX-1.2,MX+1.8,-.05,1.95));
   for(let i=0;i<20;i++)liscio(.06,.25,9,i%2?'#A9ADB8':'#9499A6',MAG.x1-.12,.13+i*.25,cz,g);
   [-4.7,4.7].forEach(dz=>{for(let i=0;i<6;i++)liscio(.22,.84,.22,i%2?INK:GIALLO,MAG.x1-.22,.42+i*.84,cz+dz,g)});liscio(.22,.3,9.6,FERRO,MAG.x1-.22,5.2,cz,g);
   const tOtto=tela(512,640,(c,w,h)=>{c.clearRect(0,0,w,h);scrivi(c,'8',w/2,h/2+30,640,700,PIXEL,'rgba(232,134,46,.9)')});
@@ -1192,8 +1194,9 @@ const BOTTEGA=(()=>{
   senzaOmbre(fu);
   senzaOmbre(g);g.visible=false;
   vivi.push({g:faro,f:T=>{faro.material.emissiveIntensity=Math.floor(T*2)%2?1.6:.25}});
-  const posti=[[BX+.15,BZ+1.45,'scatola',BX,BZ],[9.6,-2.6,'scatola',9.6,-3.75],[9.6+2.3*2,-2.55,'scatola',9.6+2.3*2,-3.75],[12,-5.6,'scatola',12,-7.3],[21,-8.9,'scatola',21,-10.5],[6.9,.4,'scatola',4.8,1.2],[8.8,.75,'scatola',8.8,VZ],[15.2,-.9,'scatola',12.6,.9],[26,-1.6,'scatola',31,cz]];
-  return ilMagazzino={g,fuori:fu,muri,ostacoli,posti,voxel,passati,giro:rett(MAG.x0+.6,MAG.x1-.7,MAG.z0+.6,MAG.z1-.55),portaBottega:[[MAG.x0-.75,zd],[MAG.x0+.85,zd]],x0:MAG.x0,x1:MAG.x1,z0:MAG.z0,z1:MAG.z1}}
+  const posti=[[BX+.15,BZ+1.45,'scatola',BX,BZ],[9.6,-2.6,'scatola',9.6,-3.75],[9.6+2.3*2,-2.55,'scatola',9.6+2.3*2,-3.75],[12,-5.6,'scatola',12,-7.3],[21,-8.9,'scatola',21,-10.5],[6.9,.4,'scatola',4.8,1.2],[8.8,.75,'scatola',8.8,VZ],NB===1?[MX+2.6,-.9,'scatola',MX,.9]:[MX-2.6,-.9,'scatola',MX,.9],[26,-1.6,'scatola',31,cz]];
+  for(let b=1;b<NB;b++)posti.push([8.8+b*PASSO,.75,'scatola',8.8+b*PASSO,VZ]);
+  return ilMagazzino={g,fuori:fu,muri,ostacoli,posti,voxel,passati,giro:rett(MAG.x0+.6,MAG.x1-.7,MAG.z0+.6,MAG.z1-.55),portaBottega:[[MAG.x0-.75,zd],[MAG.x0+.85,zd]],x0:MAG.x0,x1:MAG.x1,z0:MAG.z0,z1:MAG.z1,mx:MX,fine:FINE}}
 
  const NATALE={dal:'2026-12-17',al:'2027-01-06'};
  const NAT={ROSSO:'#A8262C',ABETE:'#2F6B4A',ABETE2:'#3E8559',ORO:'#F2B705',NEVE:'#F7F9FB',LEGNO:'#7B4A2E'};
@@ -1319,9 +1322,9 @@ const BOTTEGA=(()=>{
    regalo(gs,-.9,0,-5.2,.3,.22,.26,R,NAT.ORO);regalo(gs,-.55,0,-5.35,.22,.18,.22,NAT.ABETE,NAT.ORO);
    senzaOmbre(gs)})
   prova('magazzino',()=>{const M=o.MAGAZ;if(!M)return;const gm=grp(M.g);
-   [[17.95,1.15,.5,.46],[20.85,1.2,.42,.4],[24.35,1.2,.55,.5]].forEach(([x,z,w,h],i)=>{regalo(gm,x,0,z,w,h,w*.9,[R,NAT.ABETE,NAT.ORO][i],[NAT.ORO,NAT.NEVE,R][i]);regalo(gm,x+.05,h,z-.02,w*.6,h*.6,w*.55,[NAT.NEVE,R,NAT.ABETE][i],[R,NAT.ORO,NAT.ORO][i]);M.ostacoli.push({x0:x-.5,x1:x+.5,z0:z-.5,z1:z+.5})});
+   [[17.95,1.15,.5,.46],[20.85,1.2,.42,.4],[24.35,1.2,.55,.5]].forEach(([x,z,w,h],i)=>{if(x-.5<(M.fine||0)+.3)return;regalo(gm,x,0,z,w,h,w*.9,[R,NAT.ABETE,NAT.ORO][i],[NAT.ORO,NAT.NEVE,R][i]);regalo(gm,x+.05,h,z-.02,w*.6,h*.6,w*.55,[NAT.NEVE,R,NAT.ABETE][i],[R,NAT.ORO,NAT.ORO][i]);M.ostacoli.push({x0:x-.5,x1:x+.5,z0:z-.5,z1:z+.5})});
    lucine(gm,[9,5.45,-7.3],[19,5.45,-7.3],.5,40,.07);lucine(gm,[19,5.45,-7.3],[29,5.45,-7.3],.5,40,.07);
-   const mu=grp(gm,12.6,0,.9);mu.rotation.y=-.45;
+   const mu=grp(gm,M.mx||12.6,0,.9);mu.rotation.y=-.45;
    [-1,1].forEach(k=>{const a=box(.06,.46,.06,NAT.LEGNO,-.05,2.16,k*.28,mu);a.rotation.x=k*.35;const b=box(.05,.26,.05,NAT.LEGNO,-.05,2.4,k*.5,mu);b.rotation.x=k*.9;box(.05,.22,.05,NAT.LEGNO,-.05,2.27,k*.42,mu).rotation.x=k*.2});
    box(.14,.14,.14,mat(R,{emissive:R,emissiveIntensity:.8}),.78,.62,0,mu);
    senzaOmbre(gm)})

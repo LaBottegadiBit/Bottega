@@ -493,8 +493,6 @@ const BOTTEGA=(()=>{
   if(k==='yt'){g.fillStyle='#FF0033';tondo(g,x,y+s*.16,s,s*.68,s*.2);g.fill();g.fillStyle='#fff';g.beginPath();g.moveTo(x+s*.4,y+s*.33);g.lineTo(x+s*.68,y+s*.5);g.lineTo(x+s*.4,y+s*.67);g.closePath();g.fill()}
   if(k==='fb'){g.fillStyle='#1877F2';g.beginPath();g.arc(x+s/2,y+s/2,s/2,0,7);g.fill();g.fillStyle='#fff';g.font=`900 ${s*.78}px "DM Sans", sans-serif`;g.textAlign='center';g.textBaseline='alphabetic';g.fillText('f',x+s*.56,y+s*.86)}
   g.restore()}
- const PREZZO_PORTACHIAVI=6;
- const prezzoTag=tag=>{const t=canvasTex(512,56,(g,w,h)=>{g.fillStyle='#FFE9A8';g.fillRect(0,0,w,h);g.strokeStyle=INK;g.lineWidth=5;g.strokeRect(2.5,2.5,w-5,h-5);g.fillStyle=INK;g.font='700 38px "DM Sans", sans-serif';g.textAlign='center';g.textBaseline='middle';g.fillText('portachiavi '+PREZZO_PORTACHIAVI+' €',w/2,h/2+2)});return box(.47,.052,.015,new THREE.MeshStandardMaterial({map:t,roughness:.8}),0,-.0795,0,tag)};
  const cartellino=(nome,px,plat,voto)=>canvasTex(512,116,(g,w,h)=>{g.fillStyle='#FBF6EA';g.fillRect(0,0,w,h);g.strokeStyle=INK;g.lineWidth=6;g.strokeRect(3,3,w-6,h-6);
   let x0=14,x1=w-8;if(plat){icona(g,plat,18,20,76);x0=104}
   if(voto){const c=COL_OPZ[voto]||'#7A9E5B';g.fillStyle=c;tondo(g,w-96,20,76,76,16);g.fill();
@@ -532,7 +530,6 @@ const BOTTEGA=(()=>{
    const tex=cartellino(u.chi,u.px||58,u.plat);
    const tag=u.terra?box(.47,.107,.015,new THREE.MeshStandardMaterial({map:tex,roughness:.8}),gx,.07,gz+.17):box(.47,.107,.015,new THREE.MeshStandardMaterial({map:tex,roughness:.8}),u.x,y-.09,-2.32);
    if(u.terra)tag.rotation.x=-.2;
-   prezzoTag(tag);
    if(VENDUTI.has('u:'+u.chi+'|'+u.ogg))cartelloVenduto(g);
    const r=Object.assign({},u,{g,tag,tex,anima:extra.anima,canta:extra.canta});fatti.push(r);return r});
   if(!inAiuola)return sugliScaffali;
@@ -1139,7 +1136,7 @@ const BOTTEGA=(()=>{
    if((self.BOTTEGA_MODELLI||{})[u.tipo])return;
    const i=voxel.length,b=Math.floor(i/POSTI),j=i%POSTI,x=VX1-.32-(j%PER)*.565+b*PASSO,y=VY[Math.floor(j/PER)],og=grp(g,x,y,VZ);og.rotation.y=Math.PI;
    const extra=(FORME[u.tipo]||FORME.verde)(og,u)||{},tex=cartellino(u.chi,u.px||58,u.plat);scritte.push(tex);
-   const tag=box(.47,.107,.015,new THREE.MeshStandardMaterial({map:tex,roughness:.8}),x,y-.09,VZ-.275,g);prezzoTag(tag);
+   const tag=box(.47,.107,.015,new THREE.MeshStandardMaterial({map:tex,roughness:.8}),x,y-.09,VZ-.275,g);
    if(extra.anima)vivi.push({g:og,f:extra.anima});if(VENDUTI.has(id))cartelloVenduto(og);
    voxel.push(Object.assign({},u,{id,g:og,tag}))});
   ostacoli.push(rett(VX0-.3,FINE+.3,VZ-.5,MAG.z1));
@@ -1287,11 +1284,11 @@ const BOTTEGA=(()=>{
   prova('pupazzo',()=>pupazzo(nat,2.95,.1,2.75,.9,-.35))
   prova('renna',()=>{const R2=renna(nat,3.7,.1,2.8,1,-.5);
    const tex=cartellino('@passantinogiulio',46,'ig');
-   const tg=box(.47,.107,.015,new THREE.MeshStandardMaterial({map:tex,roughness:.8}),3.7,.17,3.37,nat);tg.rotation.x=-.5;prezzoTag(tg);
+   const tg=box(.47,.107,.015,new THREE.MeshStandardMaterial({map:tex,roughness:.8}),3.7,.17,3.37,nat);tg.rotation.x=-.5;
    box(.03,.1,.03,NAT.LEGNO,3.7,.15,3.36,nat);return R2})
   prova('rennaSalvatore',()=>{const gs=grp(nat,4.45,.1,3.0);gs.rotation.y=-.4;FORME.rennaRadio(gs);
    const tex=cartellino('Salvatore',46,'tt');
-   const tg=box(.47,.107,.015,new THREE.MeshStandardMaterial({map:tex,roughness:.8}),4.45,.17,3.37,nat);tg.rotation.x=-.5;prezzoTag(tg);
+   const tg=box(.47,.107,.015,new THREE.MeshStandardMaterial({map:tex,roughness:.8}),4.45,.17,3.37,nat);tg.rotation.x=-.5;
    box(.03,.1,.03,NAT.LEGNO,4.45,.15,3.36,nat);return gs})
   prova('giardino',()=>{const G=o.GIARD;if(!G)return;const gg=grp(G.g),Y=GIA.y,z0=G.z0,ZS=GIA.z1+.07;
    for(let z=GIA.z1-.9,i=0;z>z0+1;z-=1.7,i++)box(.64,.04,.92,NAT.NEVE,GIA.x0+.28,Y+1.53,z+(i%2)*.3,gg);

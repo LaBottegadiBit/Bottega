@@ -1,4 +1,4 @@
-self.BOTTEGA_NUMERI={"aggiornato":"2026-12-30T15:05:46.799Z","righe":[{"p":"ig","viste":3683,"follower":12,"quando":"2026-12-30T15:05:46.799Z"},{"p":"yt","viste":11648,"follower":44,"quando":"2026-12-30T15:05:46.799Z"},{"p":"tt","viste":4723,"follower":50,"quando":"2026-12-30T14:46:10.924Z"}]};
+self.BOTTEGA_NUMERI={"aggiornato":"2026-12-31T14:58:09.875Z","righe":[{"p":"ig","viste":3768,"follower":12,"quando":"2026-12-31T14:58:09.875Z"},{"p":"yt","viste":11660,"follower":44,"quando":"2026-12-31T14:58:09.875Z"},{"p":"tt","viste":4981,"follower":51,"quando":"2026-12-31T14:48:30.666Z"}]};
 self.BOTTEGA_POSTI={"aggiornato":"2026-12-24T08:14:49.831Z","posti":{"aiuola:2026-12-13":[-0.0775,0.1,2.8769,0],"video:vasetto":[0.5373,0.3,3.0337,0],"u:M4MMT|statuetta di un gatto":[1.6599,1.18,0.835,0],"u:bro|bicchiere vuoto":[0.231,1.69,-2.6516,0],"u:cicco_lomi|busto di Marx":[0.1182,2.49,-2.5739,0],"u:Hugo|ologramma":[-0.753,1.69,-2.4328,0],"u:C.|ologramma":[-0.261,1.69,-2.738,0],"u:@martino_verrastro|stella arancione cromata":[0.753,2.49,-2.726,0],"u:Martina|volpe artica giocattolo":[-0.2877,1.18,0.8217,0],"u:Daniel|pila di manga":[-1.3585,1.69,-2.55,0],"u:Federico|piatto di pasta":[-1.8505,1.69,-2.5112,0],"u:Jack🤍❤️|sciarpa biancorossa":[-0.6887,2.49,-2.7066,0],"u:@alexvitanescu|pesce":[1.1341,1.18,0.8032,0],"u:nu-7 luca|Luca il gatto":[-0.261,2.49,-2.678,0],"u:@alexvitanescu|Babbo Natale":[-0.2876,1.18,0.8515,0],"video":[-2.9925,1.455,-1.0978,-4.7124],"u:@passantinogiulio|slitta di Babbo Natale":[1.0475,1.18,0.834,0],"u:Jack🤍❤️|Babbo Natale che canta":[1.5875,1.18,0.8565,0],"u:@SaraRiccio-l6z|Sharon la barboncina":[0.753,2.49,-2.4032,0],"u:@MauroZanobini-q4v|barboncino marrone":[-1.347,2.49,-2.5366,0],"u:@Iskska-t3f|Emma la gattina":[0.231,2.49,-2.7117,0],"u:Iroha|schiaccianoci":[0.4889,1.18,0.8504,0],"u:alex|carlino con il cappello di Babbo Natale":[-0.753,2.49,-2.6539,0],"u:@OsservatoreSilenzioso|topino da Babbo Natale":[-0.6685,0.89,-2.5378,0],"g:2026-12-13||bro":[-7.762,0.22,-1.6847,0],"g:2026-12-13||Federico":[-6.7742,0.22,-2.2678,0],"g:2026-12-13||@TommasoTaccola":[-5.4391,0.22,-1.8322,0],"g:2026-12-15||It":[-14.691,0.22,-1.8448,0],"g:2026-12-15||Martina":[-13.093,0.22,-1.6501,0],"g:2026-12-15||@OsservatoreSilenzioso":[-14.937,0.22,-2.1673,0],"g:2026-12-15||Shadow":[-11.793,0.22,-2.1673,0],"g:2026-12-16||Jack🤍❤️":[-7.043,0.22,-3.7244,0],"scatola0":[-2.2686,3.29,-2.4692,0],"scatola1":[-2.8301,3.55,-2.325,0],"scatola2":[-2.9051,3.29,-2.4,0],"mance":[1.5207,1.18,0.2515,0],"diario":[-0.1453,1.18,0.3559,2.618],"sfera":[0.629,1.18,0.3993,0],"registratore":[-1.256,1.18,0.5903,-0.2618],"tarocchi":[0.6102,0.89,-2.6872,0],"candela":[2.4092,1.225,-2.5822,0],"vasetto":[-6.7102,0.22,-1.8432,0],"monitor":[-3.1137,1.455,-1.8733,-7.854],"tastiera":[-2.6082,1.455,-1.7314,-7.854],"case":[-0.8954,0,-0.2517,1.5708],"fogli":[-2.9752,0.32,-2.02,-7.854],"mouse":[-2.7803,1.455,-1.283,-7.854],"tazza":[-3.1045,1.455,-1.2593,-7.854],"tavolo":[-2.9103,0,-1.663,-7.854]}};
 self.BOTTEGA_VOTI={"aggiornato":"2026-12-17T21:47:00+01:00","attuali":[],"registro":[{"domanda":"Cosa vende la bottega?","aperta":"2026-12-13","chiude":"2026-12-15T21:00","chiusa":"2026-12-15","vince":"C","opzioni":[{"l":"A","testo":"piccole app","voti":3},{"l":"B","testo":"il ritratto a cubetti","voti":4},{"l":"C","testo":"oggetti in 3D","voti":12}],"votanti":[{"chi":"@alexvitanescu"},{"chi":"@caschilisamuele"},{"chi":"@jamilazakari1287"},{"chi":"@martino_verrastro"},{"chi":"@mecha_zoo"},{"chi":"@OsservatoreSilenzioso"},{"chi":"@passantinogiulio"},{"chi":"@TommasoTaccola"},{"chi":"★Frapy★"},{"chi":"AURA|kpsamu"},{"chi":"bro"},{"chi":"Daniel"},{"chi":"darkheadshoot"},{"chi":"Federico"},{"chi":"Francescopillitteri"},{"chi":"G.E_4️⃣"},{"chi":"GV"},{"chi":"Martina"},{"chi":"Yūky"}]},{"domanda":"Gli oggetti in 3D: come li volete?","aperta":"2026-12-15","chiude":"2026-12-16T21:00","chiusa":"2026-12-16","vince":"B","opzioni":[{"l":"A","testo":"progettazione di modelli personalizzati tramite una chat","voti":4},{"l":"B","testo":"stampati, da tenere in mano","voti":6},{"l":"C","testo":"da scaricare, per giochi e stampanti","voti":2}],"votanti":[{"chi":"@alexvitanescu"},{"chi":"@MOSTER-b1k"},{"chi":"@OsservatoreSilenzioso"},{"chi":"@PRODA016"},{"chi":"@RiccardoGarofalo-m4n"},{"chi":"@SamueleCianfrocca"},{"chi":"Daniel"},{"chi":"Hugo"},{"chi":"It"},{"chi":"Martina"},{"chi":"nu-7 luca"},{"chi":"Shadow"}]},{"domanda":"A cosa servono i tarocchi?","aperta":"2026-12-16","chiude":"2026-12-17T21:00","chiusa":"2026-12-17","vince":"A","opzioni":[{"l":"A","testo":"una carta al giorno, nei video","voti":1},{"l":"B","testo":"una pagina internet per pescarli","voti":1},{"l":"C","testo":"ditemelo voi","voti":0}],"votanti":[{"chi":"@passantinogiulio"},{"chi":"Jack🤍❤️"}]}]};
 self.BOTTEGA_VENDITE={"venduti":[]};
@@ -72,6 +72,8 @@ const BOTTEGA=(()=>{
   {chi:'@en3a_bro',plat:'yt',ogg:'presidente pinguino',tipo:'pinguinoPresidente',terra:[-.20,1.72],x:-.20,dal:12,arrivo:'2026-12-23',perche:'un presidente pinguino in giacca e cravatta (23/12, 19:18), al posto di Obama'},
   {chi:'Sofia',plat:'yt',ogg:'cane da Babbo Natale',tipo:'caneBabbo',ripiano:3,x:-1.50,dal:12,arrivo:'2026-12-24',px:72,perche:'"un cane vestito da Babbo Natale" (24/12), sotto il Giorno 12'},
   {chi:'Mohamed',plat:'yt',ogg:'elfo viola',tipo:'elfo',veste:'#7B4FB0',bordo:'#E8913A',pon:'#F6F1E7',ripiano:3,x:-.74,dal:13,arrivo:'2026-12-25',px:64,perche:'"io posso essere un elfo pls" (25/12 08:32, @MohamedElbarni-t5d8p)'},
+  {chi:'Agata',plat:'tt',ogg:'statuina di un gattino',tipo:'gattinoStatuina',terra:[-1.70,1.25],x:-1.70,dal:20,arrivo:'2026-12-31',px:56,perche:'"una statuina di un gattino" (31/12, TikTok), sotto il Giorno 19'},
+  {chi:'@passantinogiulio',plat:'ig',ogg:'catena «brí»',tipo:'catenaBri',terra:[-1.10,1.25],x:-1.10,dal:20,arrivo:'2026-12-31',perche:'"Una catena con la scritta brí" (31/12, Instagram), sotto il Giorno 19'},
  ];
  const RIPIANI=[.85,1.65,2.45,3.25],VERDI=['#5FA052','#4C8C43','#7ABF62'];
  const COL_OPZ={A:'#29D3C2',B:'#9B7EDE',C:'#E4572E',D:'#FFD23F',E:'#7A9E5B'},chiaro=c=>['#FFD23F','#29D3C2','#F29C9C'].includes(c);
@@ -358,6 +360,24 @@ const BOTTEGA=(()=>{
    box(.05,.035,.012,L,0,.15,.078,g);box(.014,.01,.006,Pk,0,.162,.085,g);
    [-1,1].forEach(s=>{box(.014,.02,.004,N,s*.025,.18,.0765,g);box(.035,.04,.03,G,s*.04,.225,.02,g);box(.018,.022,.005,Pk,s*.04,.222,.037,g)});
    box(.03,.12,.03,G,.065,.09,-.075,g);box(.034,.03,.034,G2,.065,.15,-.075,g);box(.034,.02,.034,G2,.065,.09,-.075,g)},
+  gattinoStatuina:g=>{const W='#F6F1E7',A='#E8913A',N='#2B2B33',E='#2B2233',Pk='#F29CA0';
+   box(.2,.03,.2,'#9CC9E8',0,.015,0,g);box(.08,.012,.004,'#F2B705',0,.016,.101,g);
+   box(.12,.11,.11,W,0,.0855,-.01,g);box(.04,.06,.114,A,.042,.09,-.01,g);[-1,1].forEach(s=>box(.035,.04,.03,W,s*.03,.052,.05,g));
+   box(.11,.09,.09,W,0,.187,.03,g);box(.044,.035,.094,N,-.036,.21,.03,g);
+   [-1,1].forEach(s=>box(.026,.006,.004,E,s*.025,.18,.0765,g));box(.012,.012,.004,Pk,0,.158,.0765,g);
+   box(.03,.035,.03,N,-.035,.245,.02,g);box(.016,.02,.005,Pk,-.035,.243,.0375,g);box(.03,.035,.03,A,.035,.245,.02,g);box(.016,.02,.005,Pk,.035,.243,.0375,g);
+   box(.03,.11,.03,W,.04,.095,-.075,g);box(.034,.03,.034,A,.04,.16,-.075,g);
+   box(.03,.01,.01,'#D8383A',.11,.3,0,g);[-1,1].forEach(s=>box(.01,.01,.01,'#D8383A',.11+s*.01,.31,0,g))},
+  catenaBri:g=>{const O='#F2B705',O2='#D99A00',L1='#8C5A3C',L2='#6E4429',N='#2B2233';
+   box(.18,.02,.1,L1,0,.01,0,g);box(.02,.3,.02,L1,0,.17,-.02,g);box(.2,.02,.03,L2,0,.33,-.02,g);
+   for(let i=0;i<8;i++){const t=i/7,x=.03+.065*t,y=.17+.15*t*t,z=(i%2)*.003;[-1,1].forEach(s=>{
+     if(i%2)box(.012,.018,.012,O2,s*x,y,z,g);else box(.018,.012,.012,O,s*x,y,z,g)})}
+   box(.05,.01,.012,O2,0,.166,.001,g);box(.14,.075,.012,O,0,.125,0,g);box(.146,.081,.008,O2,0,.125,-.001,g);
+   const X=(c,r,dy)=>box(.011,.011,.004,N,(c-5)*.011,.1415-r*.011+(dy||0),.0095,g);
+   [0,1,2,3].forEach(r=>X(0,r));X(1,1);X(2,2);X(1,3);
+   [1,2,3].forEach(r=>X(4,r));X(5,1);
+   [1,2,3].forEach(r=>X(9,r));X(9,0,.004);X(10,0,.004);
+   box(.03,.01,.01,'#D8383A',.11,.27,0,g);[-1,1].forEach(s=>box(.01,.01,.01,'#D8383A',.11+s*.01,.28,0,g))},
   morteGentile:g=>{const M='#4A2E6B',M2='#5E3C85',M3='#2F1D47',W='#F6F1E7',N='#2B2233',S='#C9CED6';
    box(.19,.2,.13,M,0,.1,0,g);box(.196,.04,.136,M2,0,.02,0,g);box(.196,.014,.136,M3,0,.13,0,g);
    [-1,1].forEach(s=>{box(.045,.1,.06,M,s*.12,.13,.02,g);box(.035,.035,.04,W,s*.12,.07,.03,g)});
@@ -1064,6 +1084,8 @@ const BOTTEGA=(()=>{
    box(.06,2.96,.1,LEGNO,2.43,2.18,2.2,F);box(.06,2.96,.1,LEGNO,2.67,2.18,2.2,F);box(.3,.1,.1,LEGNO,2.55,3.61,2.2,F);
    box(.18,2.86,.03,fr,2.55,2.13,2.2,F).castShadow=false;box(.18,.05,.06,LEGNO,2.55,2.1,2.2,F);
    liscio(1.3,.2,.6,PIETRA,1.95,.1,2.35,F);
+   legno(box(.5,.14,.05,LEGNO,3.03,1.9,2.125,F));box(.5,.03,.06,LEGNO2,3.03,1.82,2.125,F);
+   [2.89,3.03,3.17].forEach(x=>{box(.03,.03,.1,OTT2,x,1.9,2.05,F);box(.03,.06,.03,OTT2,x,1.93,1.99,F)});
    out.ingresso=true});
   prova('studio',()=>{const ST=o.STUDIO;if(!ST||!ST.portaG)return;
    const P=STU.porta,zp1=P.z-P.w/2,zp2=P.z+P.w/2,XM=-3.4,L=.74,H=2.94,LS=LEGNO_S,
